@@ -65,7 +65,7 @@ Walking Robot:
 
 https://www.youtube.com/watch?v=v_oRWVafkVw
 
-Sensor Fans:  
+Sensor Fans:   
 
 https://www.youtube.com/shorts/tMy3JTRgxek
 
