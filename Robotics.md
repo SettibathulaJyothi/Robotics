@@ -10,4 +10,6 @@ https://www.youtube.com/watch?v=TEeCDtAkcH4&pp=ygUYZmllbGRzIHdoZXJlIHJvYm90cyB1c
 Robots in Farming  
 https://www.youtube.com/watch?v=Qx_Rzk08YWU&pp=ygUYZmllbGRzIHdoZXJlIHJvYm90cyB1c2Vk
 
+Vr.vex.com
+
 
